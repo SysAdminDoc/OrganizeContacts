@@ -2,6 +2,10 @@
 
 All notable changes to OrganizeContacts will be documented in this file.
 
+## Unreleased
+
+- Fixed a crash when the contact list drew a contact's display name. Thanks to [De-Lynx](https://github.com/De-Lynx) for tracking it down ([#1](https://github.com/SysAdminDoc/OrganizeContacts/pull/1)).
+
 ## v0.3.6 — 2026-08-12 — Standards fidelity and release hardening
 
 - Completed RFC 7095 jCard field fidelity for addresses, embedded photos,
